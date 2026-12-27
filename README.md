@@ -4,7 +4,7 @@ A daily worklist for customer success teams at B2B service companies. It shows w
 
 It runs in the browser on synthetic data. There is no server, no login and no API key.
 
-**Product docs:** [Decision log](docs/decisions.md)
+**[Open the live demo](https://mayankud.github.io/csos/)** · [Read the decision log](docs/decisions.md)
 
 ![The queue. 18 accounts need a next step. The first one is open on the right, with its plan and the reasons it is listed.](docs/screenshot-queue.png)
 

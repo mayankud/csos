@@ -8,4 +8,4 @@ What is in place:
 - The page loads only its own files and cannot send data anywhere
 - Plans and notes stay in the open tab and disappear on reload
 
-If you find a problem, please open a private security advisory on this repo (**Security → Report a vulnerability**) rather than a public issue.
+If you find a problem, please open an issue on this repo.
